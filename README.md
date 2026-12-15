@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Suyog Sawant! 👋
 
-<!--
-**suyog-analytics/suyog-analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-Year Computer Engineering Student  
+📊 Aspiring Data Analyst | Tech Enthusiast
 
-Here are some ideas to get you started:
+### About Me
+- Interested in Data Analytics and Technology.
+- Working with Excel, MySQL and Power BI.
+- Exploring Python and Web Development.
+- Passionate about learning and building real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- **Analytics:** Microsoft Excel, Power BI
+- **Database:** MySQL
+- **Programming:** Python
+- **Web Development:** HTML, CSS, JavaScript, Flask
+
+### 🚀 Featured Projects
+
+**1. Mumbai Local Train Performance & Passenger Analytics Dashboard**
+- Created an interactive Excel dashboard.
+- Analyzed 5,000 train-operation records.
+- Used PivotTables, PivotCharts and slicers.
+
+**2. Agri Nexus – Online Marketplace**
+- Developed a platform connecting farmers and buyers.
+- Built using Python, Flask, HTML, CSS and JavaScript.
+- Integrated database functionality.
+
+### 📫 Connect With Me
+- LinkedIn: [Add your LinkedIn URL]
+- GitHub: [Add your GitHub profile URL]
+
+---
+⭐ Thanks for visiting my profile!
