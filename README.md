@@ -28,8 +28,8 @@
 - Integrated database functionality.
 
 ### 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn URL]
-- GitHub: [Add your GitHub profile URL]
+- LinkedIn: www.linkedin.com/in/suyog-sawant-3b000a377
+- GitHub: https://github.com/suyog-analytics
 
 ---
 ⭐ Thanks for visiting my profile!
